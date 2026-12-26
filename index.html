@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self' mailto:;">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self';">
 <title>SeanSnaps Studio | Springdale, AR Portrait &amp; Event Photographer</title>
 <meta name="description" content="SeanSnaps Studio is a Springdale, Arkansas photographer for portraits, sports, events and weddings across Northwest Arkansas. Packages from $75.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -157,7 +157,7 @@
     <div>
       <h2>About Sean Rogers</h2>
       <p>Hi, I'm Sean Rogers. I'm 18 and I've been shooting since 2021 and I now use a Nikon Z50 II. I love photography, people, nature, and cars, and I want to help others get photos that commemorate a special moment or time in their life.</p>
-      <p>I'm just getting my business started, which means affordable prices, lots of attention to detail, and attention to detail on every roll.</p>
+      <p>I'm just getting my business started, which means affordable prices, lots of attention to detail, and attention to detail on every shoot.</p>
       <p class="tag">The name is short because the shoot should be easy. Show up, relax, and I'll handle the rest.</p>
     </div>
   </section>
@@ -175,7 +175,8 @@
   <section id="book" class="section">
     <h2>Book a Session</h2>
     <p class="lead">Tell me what you have in mind and I'll reply within 48 hours.</p>
-    <form id="bookForm" class="form" action="mailto:seandr2004@icloud.com" method="post" enctype="text/plain">
+    <form id="bookForm" class="form" action="/api/book" method="post">
+      <label hidden>Website <input name="website" tabindex="-1" autocomplete="off"></label>
       <label>Name <input name="name" required maxlength="80" autocomplete="name"></label>
       <label>Email <input type="email" name="email" required maxlength="120" autocomplete="email"></label>
       <label>Package

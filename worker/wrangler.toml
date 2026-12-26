@@ -1,0 +1,15 @@
+name = "seansnaps-booking"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+# Route /api/book on the site's zone to this Worker. Needs seansnapsstudio.com on Cloudflare.
+routes = [{ pattern = "seansnapsstudio.com/api/book", zone_name = "seansnapsstudio.com" }]
+
+[vars]
+TO_ADDRESS = "seandr2004@icloud.com"
+FROM_ADDRESS = "booking@seansnapsstudio.com"
+
+# Sending needs Email Service set up for seansnapsstudio.com.
+# destination_address limits sends to the owner's verified address.
+[[send_email]]
+name = "EMAIL"
+destination_address = "seandr2004@icloud.com"
